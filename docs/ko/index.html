@@ -1,0 +1,64 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>인디 게임 개발자를 위한 GLB Draco·WebP 3D 압축 가이드 (Godot 4, Unity, Three.js)</title>
+<meta name="description" content="브라우저에서 서버 업로드 없이 GLB 용량을 최대 90% 줄이는 Draco + WebP 실측 벤치마크와 Godot 4, Unity, Three.js 로더 코드 모음.">
+<style>
+:root{--bg:#ffffff;--fg:#141413;--muted:#5c5b57;--line:#e6e4de;--card:#faf9f6}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--fg);line-height:1.65}
+.wrap{max-width:880px;margin:0 auto;padding:40px 20px 72px}
+nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:32px}
+.langs a{margin-left:10px;font-size:14px;color:var(--muted);text-decoration:none}
+.langs a.on,.langs a:hover{color:var(--fg);text-decoration:underline}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:0 0 14px;letter-spacing:-0.02em}
+h2{font-size:22px;margin:36px 0 12px}
+p.lead{font-size:18px;color:var(--muted);margin:0 0 24px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 32px}
+.btn{display:inline-block;padding:11px 18px;border-radius:10px;font-weight:600;text-decoration:none;font-size:15px}
+.btn.primary{background:var(--fg);color:#fff}
+.btn.sec{border:1px solid var(--line);color:var(--fg);background:var(--card)}
+table{width:100%;border-collapse:collapse;margin:16px 0 28px;font-size:15px}
+th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left}
+th{font-size:13px;text-transform:uppercase;letter-spacing:0.04em;color:var(--muted)}
+pre{background:#18181b;color:#f4f4f5;padding:16px;border-radius:12px;overflow-x:auto;font-size:13.5px;line-height:1.55}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:20px 0}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+</style></head><body><div class="wrap">
+<nav><strong>Indie 3D GLB &amp; Draco Kit (2027)</strong><div class="langs"><a href="../index.html" class="">English</a><a href="../ko/" class="on">한국어</a><a href="../de/" class="">Deutsch</a><a href="../fr/" class="">Français</a><a href="../pl/" class="">Polski</a></div></nav>
+<h1>Godot 4 · Unity · Three.js용 GLB 3D 모델 용량 최대 90% 줄이기</h1>
+<p class="lead">웹 게임(WebGL/itch.io)과 인디 게임 빌드를 빠르게 만들기 위한 브라우저 기반 meshoptimizer + Draco + WebP 압축 실측 데이터와 엔진별 로더 가이드입니다.</p>
+<div class="cta-row">
+  <a class="btn primary" href="https://almighty.you/ko/glb-compressor">무료 GLB 압축기 열기 (서버 업로드 없음)</a>
+  <a class="btn sec" href="https://almighty.you/ko/image-to-game-character">이미지 → 리깅 3D 게임 캐릭터 (미리보기 후 결제)</a>
+  <a class="btn sec" href="https://almighty.you/ko/unlimited">대량 변환 Unlimited 패스</a>
+</div>
+<h2>실측 GLB 압축 벤치마크</h2>
+<table>
+<thead><tr><th>원본 3D 모델</th><th>압축 전</th><th>Compact (Draco + WebP)</th><th>용량 절감</th><th>리깅/애니메이션</th></tr></thead>
+<tbody>
+<tr><td>고폴리곤 석상 (190만 트라이앵글)</td><td>57.0 MB</td><td>753 KB</td><td>-98.7%</td><td>정적 메시</td></tr>
+<tr><td>리깅·걷기 애니메이션 포함 강아지</td><td>80.0 MB</td><td>817 KB</td><td>-99.0%</td><td>뼈대·모션 유지</td></tr>
+<tr><td>중세 기사 샘플 (.glb)</td><td>883 KB</td><td>159 KB</td><td>-82.0%</td><td>UV·PBR 텍스처 유지</td></tr>
+</tbody></table>
+<h2>Three.js DRACOLoader 바로 복붙 코드</h2>
+<pre><code>import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import { DRACOLoader } from 'three/examples/jsm/loaders/DRACOLoader.js';
+
+const draco = new DRACOLoader();
+draco.setDecoderPath('/draco/');
+
+const loader = new GLTFLoader();
+loader.setDRACOLoader(draco);
+loader.load('/models/hero-compressed.glb', (gltf) =&gt; scene.add(gltf.scene));</code></pre>
+<h2>엔진별 추천 프리셋</h2>
+<div class="card">
+  <strong>Compact (Draco + WebP):</strong> Three.js, Babylon.js, PlayCanvas, 웹 게임에 최적.<br><br>
+  <strong>Opens everywhere (Draco 미사용 · PNG/JPEG 2K):</strong> 별도 플러그인 없이 Godot 4, Unity, Unreal Engine 5, Blender에서 바로 열 때 추천.
+</div>
+<h2>인디 3D 게임 파이프라인 빠른 링크</h2>
+<ul>
+  <li><strong>GLB 용량 압축 (무료·브라우저 로컬 처리):</strong> <a href="https://almighty.you/ko/glb-compressor">almighty.you/ko/glb-compressor</a></li>
+  <li><strong>FBX / VRM / OBJ 변환 및 자동 리깅:</strong> <a href="https://almighty.you/ko/glb-to-vrm">VRM 변환</a> · <a href="https://almighty.you/mixamo-to-glb">Mixamo 애니메이션 병합</a></li>
+  <li><strong>캐릭터 이미지로 65본 리깅 3D 캐릭터 만들기:</strong> <a href="https://almighty.you/ko/image-to-game-character">almighty.you/ko/image-to-game-character</a></li>
+  <li><strong>폴더 단위 일괄 변환 무제한 패스:</strong> <a href="https://almighty.you/ko/unlimited">almighty.you/ko/unlimited</a></li>
+</ul>
+<footer>MIT 라이선스 · <a href="https://almighty.you/ko">Almighty 한국어</a> · <a href="https://github.com/founden-bot/indie-3d-glb-draco-kit">GitHub 저장소</a></footer>
+</div></body></html>
