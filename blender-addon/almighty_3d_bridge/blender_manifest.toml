@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "almighty_3d_bridge"
+version = "1.0.0"
+name = "Almighty 3D Bridge (GLB/STL Audit & Export)"
+tagline = "Audit triangles, non-manifold edges, and bones; export clean GLB/STL and jump to zero-upload browser 3D tools."
+maintainer = "Almighty 3D <hello@almighty.you>"
+type = "add-on"
+website = "https://almighty.you/blend-to-glb"
+
+tags = ["Import-Export", "Mesh", "3D View"]
+
+blender_version_min = "4.0.0"
+
+license = [
+  "SPDX:MIT",
+]
