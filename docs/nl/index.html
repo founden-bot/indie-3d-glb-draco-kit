@@ -1,0 +1,38 @@
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GLB-bestanden tot 90% verkleinen (Draco + WebP) voor Godot 4, Unity &amp; Three.js</title>
+<meta name="description" content="Gemeten browser-benchmarks voor GLB-compressie zonder upload en 3D-tools voor indie game developers.">
+<style>
+:root{--bg:#ffffff;--fg:#141413;--muted:#5c5b57;--line:#e6e4de;--card:#faf9f6}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--fg);line-height:1.65}
+.wrap{max-width:880px;margin:0 auto;padding:40px 20px 72px}
+nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:32px}
+.langs a{margin-left:10px;font-size:14px;color:var(--muted);text-decoration:none}
+.langs a.on,.langs a:hover{color:var(--fg);text-decoration:underline}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:0 0 14px;letter-spacing:-0.02em}
+h2{font-size:22px;margin:36px 0 12px}
+p.lead{font-size:18px;color:var(--muted);margin:0 0 24px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 32px}
+.btn{display:inline-block;padding:11px 18px;border-radius:10px;font-weight:600;text-decoration:none;font-size:15px}
+.btn.primary{background:var(--fg);color:#fff}
+.btn.sec{border:1px solid var(--line);color:var(--fg);background:var(--card)}
+table{width:100%;border-collapse:collapse;margin:16px 0 28px;font-size:15px}
+th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left}
+th{font-size:13px;text-transform:uppercase;letter-spacing:0.04em;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:20px 0}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+</style></head><body><div class="wrap"><nav><strong>Indie 3D GLB &amp; Draco Kit (2027)</strong><div class="langs"><a href="../" class="">EN</a><a href="../ko/" class="">KO</a><a href="../de/" class="">DE</a><a href="../fr/" class="">FR</a><a href="../pl/" class="">PL</a><a href="../es/" class="">ES</a><a href="../it/" class="">IT</a><a href="../nl/" class="on">NL</a></div></nav>
+<h1>Verklein 3D GLB-modellen tot 90% voor Godot 4, Unity en Three.js</h1>
+<p class="lead">Lokale browsercompressie (meshoptimizer + Draco + WebP) zonder serverupload, met behoud van rig en animaties.</p>
+<div class="cta-row">
+  <a class="btn primary" href="https://almighty.you/nl/glb-compressor">Open gratis GLB-compressor</a>
+  <a class="btn sec" href="https://almighty.you/nl/image-to-game-character">Afbeelding naar gerigd 3D-personage</a>
+  <a class="btn sec" href="https://almighty.you/unlimited">Unlimited-pas voor hele mappen</a>
+</div>
+<h2>Gemeten compressiebenchmarks</h2>
+<table><thead><tr><th>Model</th><th>Origineel</th><th>Compact (Draco + WebP)</th><th>Besparing</th><th>Rig / Clips</th></tr></thead><tbody>
+<tr><td>High-poly beeld (1,9M driehoeken)</td><td>57,0 MB</td><td>753 KB</td><td>-98,7%</td><td>Statische mesh</td></tr>
+<tr><td>Gerigde en geanimeerde hond</td><td>80,0 MB</td><td>817 KB</td><td>-99,0%</td><td>Skelet en loopcyclus behouden</td></tr>
+<tr><td>Ridder voorbeeld (.glb)</td><td>883 KB</td><td>159 KB</td><td>-82,0%</td><td>UV en PBR behouden</td></tr>
+</tbody></table>
+<div class="card"><strong>Compact (Draco + WebP):</strong> Three.js, Babylon.js, PlayCanvas en HTML5-webgames.<br><br><strong>Opens everywhere (zonder Draco, PNG/JPEG 2K):</strong> direct openen in Godot 4, Unity, Unreal Engine 5 en Blender.</div>
+<footer>MIT-licentie · <a href="https://almighty.you/nl">Almighty Nederlands</a> · <a href="https://github.com/founden-bot/indie-3d-glb-draco-kit">GitHub</a></footer></div></body></html>
