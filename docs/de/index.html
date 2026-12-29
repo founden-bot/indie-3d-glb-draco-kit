@@ -1,0 +1,53 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GLB-Komprimierung mit Draco &amp; WebP für Godot 4, Unity &amp; Three.js (Indie 3D Kit)</title>
+<meta name="description" content="Gemessene GLB-Komprimierungs-Benchmarks, Three.js DRACOLoader Code und kostenlose Browser-Tools ohne Upload für Indie-Game-Entwickler.">
+<style>
+:root{--bg:#ffffff;--fg:#141413;--muted:#5c5b57;--line:#e6e4de;--card:#faf9f6}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--fg);line-height:1.65}
+.wrap{max-width:880px;margin:0 auto;padding:40px 20px 72px}
+nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:32px}
+.langs a{margin-left:10px;font-size:14px;color:var(--muted);text-decoration:none}
+.langs a.on,.langs a:hover{color:var(--fg);text-decoration:underline}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:0 0 14px;letter-spacing:-0.02em}
+h2{font-size:22px;margin:36px 0 12px}
+p.lead{font-size:18px;color:var(--muted);margin:0 0 24px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 32px}
+.btn{display:inline-block;padding:11px 18px;border-radius:10px;font-weight:600;text-decoration:none;font-size:15px}
+.btn.primary{background:var(--fg);color:#fff}
+.btn.sec{border:1px solid var(--line);color:var(--fg);background:var(--card)}
+table{width:100%;border-collapse:collapse;margin:16px 0 28px;font-size:15px}
+th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left}
+th{font-size:13px;text-transform:uppercase;letter-spacing:0.04em;color:var(--muted)}
+pre{background:#18181b;color:#f4f4f5;padding:16px;border-radius:12px;overflow-x:auto;font-size:13.5px;line-height:1.55}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:20px 0}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+</style></head><body><div class="wrap">
+<nav><strong>Indie 3D GLB &amp; Draco Kit (2027)</strong><div class="langs"><a href="../index.html" class="">English</a><a href="../ko/" class="">한국어</a><a href="../de/" class="on">Deutsch</a><a href="../fr/" class="">Français</a><a href="../pl/" class="">Polski</a></div></nav>
+<h1>3D-GLB-Modelle um bis zu 90 % verkleinern (Godot 4, Unity &amp; Three.js)</h1>
+<p class="lead">Lokale Browser-Komprimierung mit meshoptimizer, Draco und WebP ohne Server-Upload: echte Benchmarks und fertige Loader-Snippets für Indie-Entwickler und Game Jams 2027.</p>
+<div class="cta-row">
+  <a class="btn primary" href="https://almighty.you/de/glb-compressor">Kostenlosen GLB-Kompressor öffnen</a>
+  <a class="btn sec" href="https://almighty.you/de/image-to-game-character">Bild zu geriggtem 3D-Charakter</a>
+  <a class="btn sec" href="https://almighty.you/unlimited">Unlimited-Pass für ganze Ordner</a>
+</div>
+<h2>Gemessene Komprimierungs-Benchmarks</h2>
+<table>
+<thead><tr><th>Ausgangsmodell</th><th>Original</th><th>Compact (Draco + WebP)</th><th>Ersparnis</th><th>Rig / Animationen</th></tr></thead>
+<tbody>
+<tr><td>High-Poly-Statue (1,9 Mio. Dreiecke)</td><td>57,0 MB</td><td>753 KB</td><td>-98,7 %</td><td>Statisches Mesh</td></tr>
+<tr><td>Geriggter, animierter Hund</td><td>80,0 MB</td><td>817 KB</td><td>-99,0 %</td><td>Skelett &amp; Walk-Cycle erhalten</td></tr>
+<tr><td>Ritter-Beispielmodell (.glb)</td><td>883 KB</td><td>159 KB</td><td>-82,0 %</td><td>UVs &amp; PBR erhalten</td></tr>
+</tbody></table>
+<h2>Welches Preset für welche Engine?</h2>
+<div class="card">
+  <strong>Compact (Draco + WebP):</strong> Ideal für Three.js, Babylon.js, PlayCanvas und HTML5-Webspiele.<br><br>
+  <strong>Opens everywhere (ohne Draco, PNG/JPEG 2K):</strong> Öffnet direkt in Godot 4, Unity, Unreal Engine 5 und Blender ohne Zusatz-Plugin.
+</div>
+<h2>Direktlinks für deine 3D-Pipeline</h2>
+<ul>
+  <li><strong>GLB im Browser verkleinern:</strong> <a href="https://almighty.you/de/glb-compressor">almighty.you/de/glb-compressor</a></li>
+  <li><strong>Mixamo-FBX-Clips in eine GLB kombinieren:</strong> <a href="https://almighty.you/mixamo-to-glb">almighty.you/mixamo-to-glb</a></li>
+  <li><strong>Text zu PBR-3D-Modell ($2, erst ansehen):</strong> <a href="https://almighty.you/text-to-3d-model">almighty.you/text-to-3d-model</a></li>
+</ul>
+<footer>MIT-Lizenz · <a href="https://almighty.you/de">Almighty Deutsch</a> · <a href="https://github.com/founden-bot/indie-3d-glb-draco-kit">GitHub</a></footer>
+</div></body></html>
