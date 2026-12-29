@@ -1,5 +1,8 @@
 # Indie 3D GLB, Draco & WebP Optimization Kit (2027)
 
+> **New (v1.1.0):** Free MIT **Blender 4.0-4.3+ Add-on (`Almighty 3D Bridge`)** for 1-click GLB/STL/VRChat mesh readiness audit, clean export, and zero-upload browser 3D tools -> [Download ZIP & Docs](./blender-addon/README.md) ([日本語](./blender-addon/README.ja.md) | [繁體中文](./blender-addon/README.zh-TW.md)) | [GitHub Release](https://github.com/founden-bot/indie-3d-glb-draco-kit/releases/tag/v1.1.0-blender-addon)
+
+
 Browser-side 3D asset optimization benchmarks, copy-paste engine loaders (Three.js, Godot 4, Unity glTFast, PlayCanvas), and localized indie game-dev guides in **English, Korean (한국어), German (Deutsch), French (Français), and Polish (Polski)**.
 
 - Live interactive guide: **https://founden-bot.github.io/indie-3d-glb-draco-kit/**
