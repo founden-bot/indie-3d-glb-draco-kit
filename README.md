@@ -36,3 +36,11 @@ loader.load('/models/hero-compressed.glb', (gltf) => scene.add(gltf.scene));
 ## License
 
 MIT
+
+## Commercial 3D, Tabletop STL & Rigged Character Studio (See-It-First Pricing)
+
+Need custom commercial assets beyond the free CC0 starter files? Every instant maker on [Almighty](https://almighty.you/pricing?utm_source=github&utm_campaign=commercial3d_dec30) lets you inspect the spinning, textured, rigged 3D model in your browser before paying (cards are held, never charged, until you click **Keep**):
+
+- **First Studio 3D Model / Photo-to-STL ($2 to $3):** Full GLB, Draco GLB, Mixamo FBX, and watertight STL/3MF at [almighty.you/image-to-stl](https://almighty.you/image-to-stl?utm_source=github&utm_campaign=commercial3d_dec30).
+- **Rigged Game & VTuber Characters ($5 each, 4 for $15, 10 for $30, or $9/mo Characters Monthly):** VRM 1.0/0.x, GLB, and Mixamo-ready FBX with 10 clips at [almighty.you/image-to-game-character](https://almighty.you/image-to-game-character?utm_source=github&utm_campaign=commercial3d_dec30).
+- **Commercial Studio Packs & Monthly Plans:** $5 Starter (3 models), **$15 Maker (10 models, $1.50/model)**, $50 Studio (35 models), $149 (110 models), $399 (310 models), or **Studio Pro ($29/$99/$249 per month)** with 12-month credit validity and VAT/Tax ID invoicing at [almighty.you/studios](https://almighty.you/studios?utm_source=github&utm_campaign=commercial3d_dec30).
