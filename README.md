@@ -44,3 +44,7 @@ Need custom commercial assets beyond the free CC0 starter files? Every instant m
 - **First Studio 3D Model / Photo-to-STL ($2 to $3):** Full GLB, Draco GLB, Mixamo FBX, and watertight STL/3MF at [almighty.you/image-to-stl](https://almighty.you/image-to-stl?utm_source=github&utm_campaign=commercial3d_dec30).
 - **Rigged Game & VTuber Characters ($5 each, 4 for $15, 10 for $30, or $9/mo Characters Monthly):** VRM 1.0/0.x, GLB, and Mixamo-ready FBX with 10 clips at [almighty.you/image-to-game-character](https://almighty.you/image-to-game-character?utm_source=github&utm_campaign=commercial3d_dec30).
 - **Commercial Studio Packs & Monthly Plans:** $5 Starter (3 models), **$15 Maker (10 models, $1.50/model)**, $50 Studio (35 models), $149 (110 models), $399 (310 models), or **Studio Pro ($29/$99/$249 per month)** with 12-month credit validity and VAT/Tax ID invoicing at [almighty.you/studios](https://almighty.you/studios?utm_source=github&utm_campaign=commercial3d_dec30).
+
+### Full-Parity 3D Generation, Rigging & Conversion REST API
+
+Automate rigged FBX/GLB/VRM characters, photo/text-to-3D GLB/USDZ/STL models, AI PBR texturing, AI auto-rigging, and synchronous 3D format conversion through one self-serve REST API: [API Reference](https://almighty.you/docs/api) | [API Keys & Playground](https://almighty.you/app/api) | [OpenAPI 3.1](https://almighty.you/openapi.json).
