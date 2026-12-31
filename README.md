@@ -48,3 +48,10 @@ Need custom commercial assets beyond the free CC0 starter files? Every instant m
 ### Full-Parity 3D Generation, Rigging & Conversion REST API
 
 Automate rigged FBX/GLB/VRM characters, photo/text-to-3D GLB/USDZ/STL models, AI PBR texturing, AI auto-rigging, and synchronous 3D format conversion through one self-serve REST API: [API Reference](https://almighty.you/docs/api) | [API Keys & Playground](https://almighty.you/app/api) | [OpenAPI 3.1](https://almighty.you/openapi.json).
+## Commercial Game Distribution & Third-Party License Check
+
+Before shipping an original AI-generated 3D character in a commercial Steam, itch.io, console, or browser game, you can verify the exact grant and third-party limits before paying:
+
+- **Interactive Release Checker & Runnable Godot 4 CC0 Sample ZIP:** https://almighty.you/game-character-license?utm_source=github&utm_medium=repo&utm_campaign=game_character_license
+- **Terms of Service §8 (Commercial Game Grant, rev 2026-12-31):** https://almighty.you/legal/terms#game-characters
+- **Included starter animations:** 10 motions from Quaternius Universal Animation Libraries 1 & 2 (CC0 1.0, not Adobe Mixamo). Extra Mixamo clips keep Adobe's raw-file restrictions; paid VRM exports disable redistribution (package FBX or GLB in game builds).
