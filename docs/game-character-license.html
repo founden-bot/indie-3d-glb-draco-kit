@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Can I Ship an AI-Generated 3D Character in a Commercial Game? (Godot 4, Unity, Unreal, Steam)</title>
+  <meta name="description" content="Clause-by-clause commercial game character rights check: Tripo API vs free tier, OpenAI Services Agreement, Quaternius CC0 starter clips vs Adobe Mixamo, VRM limits, Steamworks Part 3 disclosure, and free runnable Godot 4 CC0 project.">
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;color:#111;line-height:1.65;background:#fff}
+    h1,h2{letter-spacing:-0.02em;line-height:1.25}
+    a{color:#111;text-underline-offset:3px}
+    .box{border:1px solid #e5e5e5;border-radius:14px;padding:1.25rem;margin:1.5rem 0;background:#fafafa}
+    table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.95rem}
+    th,td{border-bottom:1px solid #e5e5e5;padding:0.65rem 0.5rem;text-align:left;vertical-align:top}
+    .btn{display:inline-block;background:#111;color:#fff;padding:0.7rem 1.2rem;border-radius:10px;text-decoration:none;font-weight:500;margin-right:0.75rem;margin-top:0.5rem}
+    .btn-sec{display:inline-block;border:1px solid #ccc;color:#111;padding:0.7rem 1.2rem;border-radius:10px;text-decoration:none;font-weight:500;margin-top:0.5rem}
+    pre{background:#f4f4f5;padding:1rem;border-radius:10px;overflow-x:auto;font-size:0.9rem}
+  </style>
+</head>
+<body>
+  <p><a href="./">Indie 3D GLB &amp; Draco Kit</a> / Commercial Game Character License</p>
+  <h1>Can I ship an AI-generated 3D character in a commercial game?</h1>
+  <p>Before buying or packaging an original AI-generated 3D character for Steam, itch.io, consoles, mobile, or browser builds, verify the exact operator grant and every third-party limit.</p>
+  <div class="box">
+    <strong>Verify your exact release combination before paying:</strong>
+    <p>Check art provenance, distribution format (game build, web game, raw files/mod kit, or VRM), and animations (included Quaternius CC0 vs extra Adobe Mixamo clips), save <code>game-character-license.txt</code>, and download a free CC0 runnable Godot 4 project ZIP.</p>
+    <a class="btn" href="https://almighty.you/game-character-license?utm_source=github_pages&utm_medium=kit&utm_campaign=game_character_license">Open Interactive License Check</a>
+    <a class="btn-sec" href="https://almighty.you/image-to-game-character?utm_source=github_pages&utm_medium=kit&utm_campaign=game_character_license">Make a Character ($5 Only If You Keep It)</a>
+  </div>
+  <h2>Third-Party Limits That Matter Before Release</h2>
+  <table>
+    <thead><tr><th>Component</th><th>Source &amp; Clauses</th><th>What to Check</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Operator grant</strong></td><td><a href="https://almighty.you/legal/terms#game-characters">Almighty Terms §8</a> (rev 2026-12-31)</td><td>Worldwide, non-exclusive, royalty-free commercial game distribution for kept FBX, GLB, textures, rig, included motions, and sprites. No credit required. Excludes standalone asset resales, public raw source repos, mod kits, and VRM redistribution.</td></tr>
+      <tr><td><strong>3D mesh &amp; rig</strong></td><td>Tripo API Service Terms (§§2.3, 5.1-5.3, 6.1, 7.1) &amp; AUP (§§1-6)</td><td>API outputs are private by default and excluded from training (unlike Tripo's separate free web tier). No competing AI training, functional weapons, gratuitous gore, or explicit sexual content.</td></tr>
+      <tr><td><strong>Concept drawings</strong></td><td>OpenAI Services Agreement (§§4.1-4.4)</td><td>Output rights pass to the API customer as between the parties; you remain responsible for rights in your reference images and likenesses.</td></tr>
+      <tr><td><strong>10 starter animations</strong></td><td>Quaternius Universal Animation Libraries 1 &amp; 2 (CC0 1.0)</td><td>Walk, Jog, Sprint, Jump start/air/land, Idle, Hit in the chest, Death, Punch cross. CC0 1.0 allows commercial distribution without credit. Mixamo-style joint names are a naming convention only; not from Adobe.</td></tr>
+      <tr><td><strong>Extra Mixamo clips</strong></td><td>Adobe Mixamo FAQ</td><td>Permitted in commercial games, but keep raw Mixamo files inside your project team (out of public repos, asset packs, templates, and mod kits). Converting does not alter Adobe's license.</td></tr>
+      <tr><td><strong>VRM avatar file</strong></td><td>VRM Public License 1.0 (§§1 &amp; 3)</td><td>Paid VRM exports disable redistribution. Ship the paid FBX or GLB inside your game build instead.</td></tr>
+    </tbody>
+  </table>
+  <h2>Steamworks Content Survey (Part 3: Pre-Generated AI)</h2>
+  <pre>We used AI tools during development to create a character model, its textures and rig.
+The game loads the finished asset. It does not generate this character at runtime.</pre>
+  <h2>Free CC0 1.0 Test Assets (Godot 4, Unity, Unreal)</h2>
+  <ul>
+    <li><a href="https://almighty.you/game-character-license?utm_source=github_pages&utm_medium=kit&utm_campaign=game_character_license#sample">Fox Adventurer Runnable Godot 4 Project ZIP</a> (uncompressed GLB with Godot 4.8 sparse morph bufferView fix, 65 bones, 10 Quaternius CC0 clips, SHA-256 <code>asset.json</code>, <code>LICENSE.txt</code>)</li>
+    <li><a href="https://github.com/founden-bot/free-rigged-game-characters/releases/tag/v1.2.0">GitHub Release v1.2.0 (free-rigged-game-characters)</a></li>
+    <li><a href="https://almighty.you/game-character-license/samples.txt">Direct CC0 1.0 sample notice (.txt)</a></li>
+  </ul>
+</body>
+</html>
